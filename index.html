@@ -6,12 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ember & Oak Coffee</title>
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-    <script src="/_sdk/element_sdk.js"></script>
-    <script src="/_sdk/data_sdk.js"></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body class="h-full">
@@ -97,7 +95,7 @@
 
         <!-- Hero Section -->
         <section id="home" class="min-h-screen flex items-center justify-start relative pt-20"
-            style="background-image: url('../image/5.jpg'); background-size: cover; background-position: center;">
+            style="background-image: url('image/5.jpg'); background-size: cover; background-position: center;">
             <!-- Dark overlay for text readability -->
             <div class="absolute inset-0 hero-overlay"></div>
             <div class="max-w-6xl mx-auto px-6 py-20 relative z-10 flex items-center min-h-screen">
@@ -146,7 +144,7 @@
                     <div class="fade-in">
                         <!-- Coffee Shop Image -->
                         <div class="rounded-3xl overflow-hidden shadow-2xl">
-                            <img src="../image/2.jpg" alt="Coffee Shop Interior" class="w-full h-full object-cover">
+                            <img src="image/2.jpg" alt="Coffee Shop Interior" class="w-full h-full object-cover">
                         </div>
                     </div>
 
@@ -294,6 +292,96 @@
                         </div>
                     </div>
 
+                    <div class="menu-item hot rounded-2xl p-6 transition-all" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Americano</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Rich espresso
+                                    with hot water</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱160</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Strong</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Classic</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item hot rounded-2xl p-6 transition-all" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Hazelnut Macchiato</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Espresso marked
+                                    with hazelnut foam</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱260</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Nutty</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Premium</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item hot rounded-2xl p-6 transition-all" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Flat White</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Velvety
+                                    microfoam over double shot</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱235</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Silky</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Artisan</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item hot rounded-2xl p-6 transition-all" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    White Chocolate Mocha</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Sweet white
+                                    chocolate with espresso</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱285</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Decadent</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Signature</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item hot rounded-2xl p-6 transition-all" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Café Au Lait</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">French-style
+                                    coffee with steamed milk</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱220</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Mild</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Traditional</span>
+                        </div>
+                    </div>
+
                     <!-- Cold Items -->
                     <div class="menu-item cold rounded-2xl p-6 transition-all hidden" style="background: white;">
                         <div class="flex justify-between items-start mb-4">
@@ -349,6 +437,78 @@
                         </div>
                     </div>
 
+                    <div class="menu-item cold rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Iced Vanilla Latte</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Smooth vanilla
+                                    over ice</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱245</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Creamy</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Refreshing</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item cold rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Frappuccino</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Blended coffee
+                                    with whipped cream</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱280</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Frozen</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Popular</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item cold rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Iced Mocha</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Chilled
+                                    chocolate espresso delight</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱270</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Chocolate</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Iced</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item cold rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Nitro Cold Brew</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Nitrogen-infused
+                                    silky cold brew</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱295</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Premium</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Velvety</span>
+                        </div>
+                    </div>
+
                     <!-- Pastries -->
                     <div class="menu-item pastries rounded-2xl p-6 transition-all hidden" style="background: white;">
                         <div class="flex justify-between items-start mb-4">
@@ -401,6 +561,78 @@
                                 style="background: var(--latte-beige); color: var(--coffee-brown);">Warm</span>
                             <span class="px-3 py-1 rounded-full text-xs"
                                 style="background: var(--latte-beige); color: var(--coffee-brown);">Favorite</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item pastries rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Chocolate Chip Cookie</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Chewy with
+                                    Belgian chocolate</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱150</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Sweet</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Kids Love</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item pastries rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Almond Biscotti</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Crunchy Italian
+                                    twice-baked cookie</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱165</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Crunchy</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Perfect Pair</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item pastries rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Banana Bread</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Moist and nutty
+                                    homemade loaf</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱185</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Moist</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Comfort Food</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item pastries rounded-2xl p-6 transition-all hidden" style="background: white;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-heading text-xl font-semibold" style="color: var(--coffee-brown);">
+                                    Pain au Chocolat</h3>
+                                <p class="text-sm mt-1" style="color: var(--dark-roast); opacity: 0.7;">Flaky pastry
+                                    with dark chocolate</p>
+                            </div>
+                            <span class="font-heading text-xl font-bold" style="color: var(--caramel);">₱205</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">French</span>
+                            <span class="px-3 py-1 rounded-full text-xs"
+                                style="background: var(--latte-beige); color: var(--coffee-brown);">Buttery</span>
                         </div>
                     </div>
                 </div>
@@ -711,8 +943,7 @@
 
     </div>
 
-    <script src="script.js"></script>
-    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9cf3c88f34e75657',t:'MTc3MTMxNTU2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
