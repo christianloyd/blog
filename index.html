@@ -658,46 +658,9 @@
 
                 <div class="grid md:grid-cols-2 gap-12 items-center">
                     <div class="fade-in">
-                        <!-- Map Placeholder with SVG -->
-                        <div class="rounded-3xl overflow-hidden shadow-2xl" style="background: var(--cream);">
-                            <svg viewBox="0 0 400 300" class="w-full">
-                                <!-- Map background -->
-                                <rect fill="#e8dcc8" width="400" height="300" />
-
-                                <!-- Streets -->
-                                <rect x="0" y="130" width="400" height="40" fill="#f5ebe0" />
-                                <rect x="180" y="0" width="40" height="300" fill="#f5ebe0" />
-
-                                <!-- Buildings -->
-                                <rect x="20" y="40" width="60" height="80" rx="5" fill="#d6bfa9" />
-                                <rect x="100" y="50" width="50" height="70" rx="5" fill="#c9ad94" />
-                                <rect x="250" y="30" width="70" height="90" rx="5" fill="#d6bfa9" />
-                                <rect x="340" y="45" width="45" height="75" rx="5" fill="#c9ad94" />
-
-                                <rect x="20" y="190" width="70" height="90" rx="5" fill="#c9ad94" />
-                                <rect x="110" y="200" width="50" height="80" rx="5" fill="#d6bfa9" />
-                                <rect x="250" y="185" width="60" height="95" rx="5" fill="#d6bfa9" />
-                                <rect x="330" y="195" width="55" height="85" rx="5" fill="#c9ad94" />
-
-                                <!-- Our coffee shop marker -->
-                                <g transform="translate(200, 120)">
-                                    <ellipse cx="0" cy="25" rx="15" ry="5" fill="rgba(75,46,43,0.3)" />
-                                    <path d="M0 0 L-12 -35 Q0 -45 12 -35 Z" fill="#C68B59" />
-                                    <circle cx="0" cy="-30" r="8" fill="#4B2E2B" />
-                                    <text x="0" y="-27" text-anchor="middle" fill="white" font-size="10">☕</text>
-                                </g>
-
-                                <!-- Trees -->
-                                <circle cx="50" cy="145" r="8" fill="#7a9d69" />
-                                <circle cx="350" cy="145" r="8" fill="#7a9d69" />
-                                <circle cx="160" cy="165" r="6" fill="#7a9d69" />
-
-                                <!-- Street labels -->
-                                <text x="90" y="155" fill="#4B2E2B" font-size="10" font-family="sans-serif">Oak
-                                    Street</text>
-                                <text x="185" y="280" fill="#4B2E2B" font-size="10" font-family="sans-serif"
-                                    transform="rotate(-90, 185, 280)">Ember Ave</text>
-                            </svg>
+                        <!-- Map Image -->
+                        <div class="rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="image/11.png" alt="Coffee Shop Location Map" class="w-full h-full object-cover">
                         </div>
                     </div>
 
@@ -715,8 +678,8 @@
                             <div>
                                 <h3 class="font-heading text-xl font-semibold mb-1" style="color: var(--coffee-brown);">
                                     Address</h3>
-                                <p id="location-address" style="color: var(--dark-roast);">123 Ember Avenue, Oak
-                                    District<br>Portland, OR 97201</p>
+                                <p id="location-address" style="color: var(--dark-roast);">Purok Esmeralda B P Sabate
+                                    St, Brgy San Jose District<br>Pagadian City, Zamboanga del Sur</p>
                             </div>
                         </div>
 
@@ -749,7 +712,7 @@
                             <div>
                                 <h3 class="font-heading text-xl font-semibold mb-1" style="color: var(--coffee-brown);">
                                     Phone</h3>
-                                <p style="color: var(--dark-roast);">(503) 555-BREW</p>
+                                <p style="color: var(--dark-roast);">0987 452 1364</p>
                             </div>
                         </div>
                     </div>

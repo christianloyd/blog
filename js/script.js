@@ -4,7 +4,7 @@ const defaultConfig = {
   tagline: 'Where every cup tells a story',
   about_title: 'Our Story',
   about_text: 'Born from a passion for exceptional coffee and warm community spaces, Ember & Oak began as a dream shared between two friends. We believe that great coffee isn\'t just about the beans—it\'s about the moments it creates.',
-  address: '123 Ember Avenue, Oak District\nPortland, OR 97201',
+  address: 'Purok Esmeralda B P Sabate St, Brgy San Jose District\nPagadian City, Zamboanga del Sur',
   hours: 'Monday - Friday: 6:30 AM - 8:00 PM\nSaturday - Sunday: 7:00 AM - 9:00 PM',
   font_family: 'Playfair Display',
   font_size: 16,
@@ -86,14 +86,14 @@ if (window.dataSdk) {
 function applyConfig() {
   const baseSize = config.font_size || defaultConfig.font_size;
   const fontFamily = config.font_family || defaultConfig.font_family;
-  
+
   // Apply colors
   document.documentElement.style.setProperty('--cream', config.background_color || defaultConfig.background_color);
   document.documentElement.style.setProperty('--latte-beige', config.surface_color || defaultConfig.surface_color);
   document.documentElement.style.setProperty('--dark-roast', config.text_color || defaultConfig.text_color);
   document.documentElement.style.setProperty('--coffee-brown', config.primary_action_color || defaultConfig.primary_action_color);
   document.documentElement.style.setProperty('--caramel', config.secondary_action_color || defaultConfig.secondary_action_color);
-  
+
   // Apply text content
   const heroTitle = document.getElementById('hero-title');
   const heroTagline = document.getElementById('hero-tagline');
@@ -102,49 +102,49 @@ function applyConfig() {
   const locationAddress = document.getElementById('location-address');
   const locationHours = document.getElementById('location-hours');
   const navLogo = document.getElementById('nav-logo');
-  
+
   if (heroTitle) {
     heroTitle.textContent = config.shop_name || defaultConfig.shop_name;
     heroTitle.style.fontFamily = `${fontFamily}, 'Playfair Display', serif`;
     heroTitle.style.fontSize = `${baseSize * 4}px`;
   }
-  
+
   if (heroTagline) {
     heroTagline.textContent = config.tagline || defaultConfig.tagline;
     heroTagline.style.fontSize = `${baseSize * 1.25}px`;
   }
-  
+
   if (aboutTitle) {
     aboutTitle.textContent = config.about_title || defaultConfig.about_title;
     aboutTitle.style.fontFamily = `${fontFamily}, 'Playfair Display', serif`;
     aboutTitle.style.fontSize = `${baseSize * 2.5}px`;
   }
-  
+
   if (aboutText) {
     aboutText.textContent = config.about_text || defaultConfig.about_text;
     aboutText.style.fontSize = `${baseSize * 1.125}px`;
   }
-  
+
   if (locationAddress) {
     locationAddress.innerHTML = (config.address || defaultConfig.address).replace(/\n/g, '<br>');
     locationAddress.style.fontSize = `${baseSize}px`;
   }
-  
+
   if (locationHours) {
     locationHours.innerHTML = (config.hours || defaultConfig.hours).replace(/\n/g, '<br>');
     locationHours.style.fontSize = `${baseSize}px`;
   }
-  
+
   if (navLogo) {
     navLogo.textContent = config.shop_name || defaultConfig.shop_name;
     navLogo.style.fontFamily = `${fontFamily}, 'Playfair Display', serif`;
   }
-  
+
   // Apply font to all headings
   document.querySelectorAll('.font-heading').forEach(el => {
     el.style.fontFamily = `${fontFamily}, 'Playfair Display', serif`;
   });
-  
+
   // Apply body font size
   document.body.style.fontSize = `${baseSize}px`;
 }
@@ -203,7 +203,7 @@ if (mobileMenuBtn && mobileMenu) {
   mobileMenuBtn.addEventListener('click', () => {
     mobileMenu.classList.toggle('hidden');
   });
-  
+
   // Close mobile menu when clicking a link
   mobileMenu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
@@ -219,7 +219,7 @@ const menuItems = document.querySelectorAll('.menu-item');
 menuTabs.forEach(tab => {
   tab.addEventListener('click', () => {
     const category = tab.dataset.category;
-    
+
     // Update active tab styling
     menuTabs.forEach(t => {
       if (t === tab) {
@@ -232,7 +232,7 @@ menuTabs.forEach(tab => {
         t.style.border = '2px solid var(--coffee-brown)';
       }
     });
-    
+
     // Show/hide menu items
     menuItems.forEach(item => {
       if (item.classList.contains(category)) {
@@ -250,7 +250,7 @@ let lastScroll = 0;
 
 window.addEventListener('scroll', () => {
   const currentScroll = window.scrollY;
-  
+
   if (currentScroll > 100) {
     navbar.style.background = 'var(--cream)';
     navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
@@ -258,7 +258,7 @@ window.addEventListener('scroll', () => {
     navbar.style.background = 'transparent';
     navbar.style.boxShadow = 'none';
   }
-  
+
   lastScroll = currentScroll;
 });
 
@@ -282,21 +282,21 @@ const btnLoading = document.getElementById('btn-loading');
 if (contactForm) {
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-    
+
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
     const message = document.getElementById('message').value.trim();
-    
+
     if (!name || !email || !message) {
       showToast('Please fill in all fields');
       return;
     }
-    
+
     // Show loading state
     if (submitBtn) submitBtn.disabled = true;
     if (btnText) btnText.classList.add('hidden');
     if (btnLoading) btnLoading.classList.remove('hidden');
-    
+
     if (window.dataSdk) {
       const result = await window.dataSdk.create({
         name,
@@ -304,7 +304,7 @@ if (contactForm) {
         message,
         submitted_at: new Date().toISOString()
       });
-      
+
       if (result.isOk) {
         showToast('Message sent successfully! ☕');
         contactForm.reset();
@@ -316,7 +316,7 @@ if (contactForm) {
       showToast('Message sent successfully! ☕');
       contactForm.reset();
     }
-    
+
     // Reset button state
     if (submitBtn) submitBtn.disabled = false;
     if (btnText) btnText.classList.remove('hidden');
@@ -326,7 +326,7 @@ if (contactForm) {
 
 // Smooth scrolling for anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
+  anchor.addEventListener('click', function (e) {
     e.preventDefault();
     const target = document.querySelector(this.getAttribute('href'));
     if (target) {
